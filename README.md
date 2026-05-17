@@ -52,5 +52,5 @@ We are looking for white-hat hackers, SDR (Software Defined Radio) experts, and 
 当方は専門知識を持たないインシデント当事者（データホルダー）です。SDR（ソフトウェア無線）を用いた電波解析や、物理フォレンジック、信号処理に精通した有志の技術者による独立した検証・協力を求めています。
 
 ### How to Contact / お問い合わせ
-If you are interested in reviewing the raw raw data or performing on-site signal hunting near the coordinates above, please reach out via GitHub Issues or contact our designated channels.
+If you are interested in reviewing the raw data or performing on-site signal hunting near the coordinates above, please reach out via GitHub Issues or contact our designated channels.
 上記の座標環境におけるシグナル・ハンティングや、生データの検証に関心がある場合は、GitHubのIssues、または各セキュリティ窓口経由でご連絡ください。
