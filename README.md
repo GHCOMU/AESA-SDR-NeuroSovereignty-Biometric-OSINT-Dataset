@@ -16,7 +16,8 @@ This repository provides open-source intelligence (OSINT) data and legal/medical
    - **Mechanism**: Continuous, real-time 24/7 phase tracking and dynamic AESA (Active Electronically Scanned Array) beamforming path updates, capable of penetrating concrete shielded environments.
 
 2. **Cross-Domain Infrastructure (クロスドメイン・インフラ)**:
-   - Correlation with next-gen technology shifts (Low Earth Orbit satellite constellations / SpaceX, advanced multi-source data processing frameworks / Palantir).
+   - Correlation with next-gen technology shifts (Low Earth Orbit satellite constellations, advanced multi-source data processing and AI core frameworks).
+   - Coherent wave interference utilizing terrestrial infrastructure hubs and space-layer networks.
    - Coherent wave interference utilizing terrestrial hubs and space-layer networks.
 
 3. **Bio-Cyber Interface (神経主権への直接干渉)**:
