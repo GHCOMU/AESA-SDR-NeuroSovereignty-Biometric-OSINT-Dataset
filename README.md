@@ -32,17 +32,18 @@ We possess a total of 13 structured evidence documents. Researchers and white-ha
 現在、以下の全13点の客観的証跡および分析データを構築・保有しています。専門家やホワイトハッカーからの要請に応じて、安全な経路でデータを提供可能です。
 
 * **Doc 1**: e-Gov Cyber Police Bureau - Official report reception records (e-Govサイバー警察局 通報・受理記録)
-* **Doc 2**: Medical Certificate - Complete clear EEG (Electroencephalography) and brain MRI results proving "No organic/structural abnormalities" (外部環境要因の逆説的証明となる福岡中央病院の確定診断書)
+* **Doc 2**: Medical Certificate - Complete clear EEG and brain MRI results proving "No organic/structural abnormalities" (外部環境要因の逆説的証明となる医療機関の確定診断書)
 * **Doc 3**: Technical Correlation and Background Analysis Report (技術的相関および背景報告)
-* **Doc 4**: Technology-Shift Patent & Enterprise List (SpaceX, Palantir, Accenture, etc.) (特許・企業相関リスト)
-* **Doc 5**: Raw Evidence Media from Instagram & YouTube (証拠原本)
-* **Doc 6/7**: UNESCO Recommendation on the Ethics of Neurotechnology Context & Japanese Translation (ユネスコ倫理勧告背景資料)
+* **Doc 4**: Technology-Shift Patent & Global Infrastructure Analysis List (技術シフト・特許相関リスト)
+* **Doc 5**: Raw Evidence Media from Digital Platforms (証拠原本メディア)
+* **Doc 6**: UNESCO Recommendation on the Ethics of Neurotechnology Context (ユネスコ倫理勧告採択の背景)
+* **Doc 7**: UNESCO Recommendation on the Ethics of Neurotechnology - Official Text (日本語訳UNESCO勧告)
 * **Doc 8**: 24/7 Real-time Video Evidence Logs of Biometric Disruption (生体機能干渉のリアルタイム映像記録)
-* **Doc 9**: Symptom Log: Interference against Cognitive Freedom & Neuro-Sovereignty (精神項目報告)
-* **Doc 10**: Symptom Log: Infringement of Physical Integrity & Autonomic Nervous System (身体項目報告)
-* **Doc 11**: **Spatial Engineering & Path Analysis Profile (百道浜ハブ～西新間AESAビームフォーミング経路解析) ※Attached in this Repo / 本リポジトリに添付**
+* **Doc 9**: Symptom Log: Interference against Cognitive Freedom & Neuro-Sovereignty (精神項目報告：神経主権への干渉)
+* **Doc 10**: Symptom Log: Infringement of Physical Integrity & Autonomic Nervous System (身体項目報告：身体的完全性の侵害)
+* **Doc 11**: Spatial Engineering & Path Analysis Profile (特定座標間における空間工学的・ベクトル解析資料)
 * **Doc 12**: Overall Executive Summary of OSINT Mapping & Administrative Reports (空間工学サマリー報告書)
-* **Doc 13**: Complete Logs of Official Responses from Administrative Authorities (Kyushu Bureau of Telecommunications, Police Dept, National Consumer Affairs Center CCJ #00076088) (九州総合通信局・警察等の行政限界・救済空白の公式公文書記録)
+* **Doc 13**: Complete Logs of Official Responses from Administrative Authorities (Kyushu Bureau of Telecommunications, Police Dept, National Consumer Affairs Center CCJ) (各公的機関との対応記録一式：救済空白の公式公文書記録)
 
 ---
 
