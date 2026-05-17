@@ -11,10 +11,9 @@ This repository provides open-source intelligence (OSINT) data and legal/medical
 ## 🛰️ Technical Characteristics & Architecture (技術的特異性)
 
 1. **Spatial Dynamic Tracking (常時ロックオン)**:
-   - **Base Hub (百道浜ハブ)**: `[33.5786, 130.3441]` (Fukuoka, Japan)
-   - **Target Area (ターゲットエリア)**: Nishijin, Sawara-ku, Fukuoka (Residence)
+   - **Base Hub (百道浜ハブ周辺セクター)**: `[33.5932, 130.3515]` (Fukuoka, Japan)
+   - **Target Area (ターゲットエリア)**: Nishijin Sector, Sawara-ku, Fukuoka (Normalized Endpoint)
    - **Mechanism**: Continuous, real-time 24/7 phase tracking and dynamic AESA (Active Electronically Scanned Array) beamforming path updates, capable of penetrating concrete shielded environments.
-
 2. **Cross-Domain Infrastructure (クロスドメイン・インフラ)**:
    - Correlation with next-gen technology shifts (Low Earth Orbit satellite constellations, advanced multi-source data processing and AI core frameworks).
    - Coherent wave interference utilizing terrestrial infrastructure hubs and space-layer networks.
